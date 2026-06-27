@@ -1,0 +1,27 @@
+{
+    "project_name": "Marine_PULSE Sonar Image Data Quality and EDA Pipeline",
+    "pipeline_type": "Image data validation and EDA only",
+    "ml_training_used": false,
+    "total_images": 627,
+    "train_images": 437,
+    "test_images": 190,
+    "corrupt_images": 0,
+    "duplicate_images": 0,
+    "blank_or_near_blank_images": 0,
+    "low_contrast_images": 0,
+    "small_file_images": 1,
+    "small_dimension_images": 0,
+    "image_format": [
+        "JPEG"
+    ],
+    "image_mode": [
+        "RGB"
+    ],
+    "unique_dimension_count": 624,
+    "main_outputs": [
+        "marine_pulse_image_metadata.csv",
+        "marine_pulse_quality_summary.csv",
+        "marine_pulse_suspicious_images.csv",
+        "marine_pulse_duplicate_images.csv"
+    ]
+}

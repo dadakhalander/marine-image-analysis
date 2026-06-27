@@ -1,0 +1,6 @@
+quality_check,count
+corrupt_images,0
+blank_or_near_blank_images,0
+low_contrast_images,0
+small_files_under_10kb,1
+small_dimension_images,0
